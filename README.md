@@ -1,7 +1,5 @@
 # Do Multilingual Transformers Beat Translation? Sentiment Analysis on Hindi and English Code Mixed Sports Discourse
 
-Code, predictions and result tables for the ICON paper. The release contains no tweet text, usernames or translations. Tweets are identified by ID only.
-
 ## Abstract
 
 Hindi and English (Hi-En) code mixing is common on Indian social media, yet sentiment tools for it are seldom validated against human labels with uncertainty estimates. We compare multilingual transformers XLM-RoBERTa and mBERT, with LLM translation followed by the lexicon tool VADER. Our dataset comprises 27,308 tweets about six Indian athletes, with a gold standard of 498 tweets annotated by three bilingual annotators (Fleiss' κ = 0.615). We cross three classifiers with raw, cleaned (URLs, mentions and hashtag symbols removed) and translated text from three sources (a hybrid LLM and Google Translate pipeline, Claude 3.5 Sonnet, GPT-4o-mini). Translation raises VADER's accuracy by 5.4 to 5.8 points, mainly because VADER cannot read Devanagari. For XLM-RoBERTa, cleaning alone gains 5.8 points (p < 0.001), and translation adds only 0.6 to 2.4 further points, none significant. On identical translated text, XLM-RoBERTa is 4.8 to 7.0 points more accurate than VADER, significant after multiple comparison correction only for GPT translations. mBERT has the lowest macro F1 in most conditions because it almost never predicts neutral.
