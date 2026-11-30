@@ -1,0 +1,28 @@
+{
+  "created_utc": "2026-11-29T23:13:59.603626+00:00",
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "statsmodels": "0.15.0",
+    "vaderSentiment": "3.3.2",
+    "torch": "2.14.1+cpu",
+    "transformers": "5.22.1",
+    "huggingface_hub": "1.33.0",
+    "tokenizers": "0.23.3",
+    "anthropic": null,
+    "openai": "2.54.0",
+    "tqdm": "4.67.3"
+  },
+  "seed": 42,
+  "file": "pred_vader__trans_openai_strip.csv",
+  "system": "vader",
+  "variant": "trans_openai_strip",
+  "n": 498,
+  "base": "gold",
+  "text_source": "trans_openai_strip",
+  "kind": "vader"
+}

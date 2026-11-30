@@ -1,0 +1,40 @@
+{
+  "created_utc": "2026-11-29T21:31:02.933403+00:00",
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "statsmodels": "0.15.0",
+    "vaderSentiment": "3.3.2",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.22.1",
+    "huggingface_hub": "1.33.0",
+    "tokenizers": "0.23.3",
+    "anthropic": null,
+    "openai": "2.54.0",
+    "tqdm": "4.67.3"
+  },
+  "seed": 42,
+  "file": "pred_mbert__trans_legacy.csv",
+  "system": "mbert",
+  "variant": "trans_legacy",
+  "n": 498,
+  "base": "gold",
+  "text_source": "translated_legacy",
+  "kind": "hf",
+  "model": "nlptown/bert-base-multilingual-uncased-sentiment",
+  "mapper": "stars",
+  "revision_requested": null,
+  "commit_hash": null,
+  "device": 0,
+  "raw_label_counts": {
+    "5 stars": 125,
+    "4 stars": 42,
+    "1 star": 302,
+    "3 stars": 16,
+    "2 stars": 13
+  }
+}
