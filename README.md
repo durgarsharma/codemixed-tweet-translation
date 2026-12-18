@@ -22,7 +22,7 @@ Hindi and English (Hi-En) code mixing is common on Indian social media, yet sent
 
 ## Data Release
 
-Dataset can be found at: https://drive.google.com/drive/folders/1F2beSzQsGVwkIWFYFMDEnWpMvWn1xxtg?usp=sharing
+Dataset can be found at: https://drive.google.com/drive/folders/1-P7fBiNOyiUpgop_mcLHFXKYyCdc8teT?usp=sharing 
 
 | File | Content |
 | :--- | :--- |
