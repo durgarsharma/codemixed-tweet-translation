@@ -24,11 +24,11 @@ Hindi and English (Hi-En) code mixing is common on Indian social media, yet sent
 
 Dataset can be found at: https://drive.google.com/drive/folders/1-P7fBiNOyiUpgop_mcLHFXKYyCdc8teT?usp=sharing 
 
-| File | Content |
-| :--- | :--- |
-| `all_tweets_combined.csv` | list of all tweets with tweet_id, athlete, raw_content |
-| `tweets_gold_standard.csv` | list of 498 tweets selected for human annotation |
-| `annotated_tweets_1.csv` | sentiments by annotator 1 |
-| `annotated_tweets_2.csv` | sentiments by annotator 2 |
-| `annotated_tweets_3.csv` | sentiments by annotator 3 |
+| File | Content | Total Tweets |
+| :--- | :--- | :--- |
+| `all_tweets_combined.csv` | list of all tweets with tweet_id, athlete, raw_content | 27,308 |
+| `tweets_gold_standard.csv` | list of tweets selected for human annotation | 498 |
+| `annotated_tweets_1.csv` | sentiments by annotator 1 | - |
+| `annotated_tweets_2.csv` | sentiments by annotator 2 | - |
+| `annotated_tweets_3.csv` | sentiments by annotator 3 | - |
 
